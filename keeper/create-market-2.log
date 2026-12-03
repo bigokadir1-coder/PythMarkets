@@ -1,0 +1,41 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+wallet 6AJ3t2JueQG23LWSUnFKSBFaXkD39kahm4YCJUSaqxhh | SOL 0.8887569 | mUSDC 927.997752
+Pyth SOL/USD $71.21337307 (publish_time 1796269730, age 32s, conf $0.02222097, verif 1)
+strike $71 (above) | name "SOL above $71 in 60 min?" | duration 3600s | deposit 50 mUSDC
+sent [create price market] 2XNPMh1dT6ueiv79oK3zZSPcNYm6hGfKprk7yNX2v1cJJ5FzGjRu32fTCXRYegXyLgnVgDNxxcWR95qATTk8yXhw https://solscan.io/tx/2XNPMh1dT6ueiv79oK3zZSPcNYm6hGfKprk7yNX2v1cJJ5FzGjRu32fTCXRYegXyLgnVgDNxxcWR95qATTk8yXhw?cluster=devnet
+finalized [create price market] slot 528894429
+market F8S1BpvDin7LC2ApfPpQvXkgn6ZKqA3iTPDeo9AWaL5d (id 274253570202649)
+link https://pm-amm-devnet.vercel.app/market/274253570202649
+explorer https://solscan.io/account/F8S1BpvDin7LC2ApfPpQvXkgn6ZKqA3iTPDeo9AWaL5d?cluster=devnet
+create tx 2XNPMh1dT6ueiv79oK3zZSPcNYm6hGfKprk7yNX2v1cJJ5FzGjRu32fTCXRYegXyLgnVgDNxxcWR95qATTk8yXhw https://solscan.io/tx/2XNPMh1dT6ueiv79oK3zZSPcNYm6hGfKprk7yNX2v1cJJ5FzGjRu32fTCXRYegXyLgnVgDNxxcWR95qATTk8yXhw?cluster=devnet
+sent [buy YES 2 mUSDC] 4dJhc1Ep1xbjWFTcY8spz8mTX3pcRqHmSkc39b9gVamEdPW4pFNuxfbVhp7HgkEUFbx4tdW4SKmPoHTQQQMona8d https://solscan.io/tx/4dJhc1Ep1xbjWFTcY8spz8mTX3pcRqHmSkc39b9gVamEdPW4pFNuxfbVhp7HgkEUFbx4tdW4SKmPoHTQQQMona8d?cluster=devnet
+finalized [buy YES 2 mUSDC] slot 528894456
+buy YES tx 4dJhc1Ep1xbjWFTcY8spz8mTX3pcRqHmSkc39b9gVamEdPW4pFNuxfbVhp7HgkEUFbx4tdW4SKmPoHTQQQMona8d https://solscan.io/tx/4dJhc1Ep1xbjWFTcY8spz8mTX3pcRqHmSkc39b9gVamEdPW4pFNuxfbVhp7HgkEUFbx4tdW4SKmPoHTQQQMona8d?cluster=devnet
+bought 3.872235 YES; YES now 51.23%
+registered in /home/hatch/workspace/goals/solana-perps-prediction-markets-hackathon/keeper/markets.json (status live, endTs 1796273362 = 2026-12-03T04:49:22.000Z)
+{
+  "marketPda": "F8S1BpvDin7LC2ApfPpQvXkgn6ZKqA3iTPDeo9AWaL5d",
+  "marketId": 274253570202649,
+  "name": "SOL above $71 in 60 min?",
+  "feed": "SOL/USD",
+  "feedId": "ef0d8b6fda2ceba41da15d4095d1da392a0d2f8ed0c6c7bc0f4cfac8c280b56d",
+  "feedAccount": "7UVimffxr9ow1uXYxsr4LHAcV58mLzhmwaeKvJ1pjLiE",
+  "strike": 71,
+  "direction": "above",
+  "endTs": 1796273362,
+  "depositUsdc": 50,
+  "buyUsdc": 2,
+  "buySide": "yes",
+  "bought": "3.872235",
+  "createdTx": "2XNPMh1dT6ueiv79oK3zZSPcNYm6hGfKprk7yNX2v1cJJ5FzGjRu32fTCXRYegXyLgnVgDNxxcWR95qATTk8yXhw",
+  "buyTx": "4dJhc1Ep1xbjWFTcY8spz8mTX3pcRqHmSkc39b9gVamEdPW4pFNuxfbVhp7HgkEUFbx4tdW4SKmPoHTQQQMona8d",
+  "pythAtCreation": {
+    "price": 71.21337307,
+    "publishTime": 1796269730,
+    "ageSeconds": 32,
+    "conf": 0.02222097
+  },
+  "status": "live",
+  "createdAt": "2026-12-03T03:49:36.694Z",
+  "link": "https://pm-amm-devnet.vercel.app/market/274253570202649"
+}

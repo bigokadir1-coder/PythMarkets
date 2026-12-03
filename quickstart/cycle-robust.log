@@ -1,0 +1,45 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+wallet  6AJ3t2JueQG23LWSUnFKSBFaXkD39kahm4YCJUSaqxhh
+SOL start 0.970686525
+sent [create 300s market] 4z7d8aBn32cpFVvfQvmG1LAnnKBDetk2TR4PZtfcP8Cb76y21AUHNxjmUxxB2MjwaPVKZX65YrLc6vSvw71ttcVQ https://solscan.io/tx/4z7d8aBn32cpFVvfQvmG1LAnnKBDetk2TR4PZtfcP8Cb76y21AUHNxjmUxxB2MjwaPVKZX65YrLc6vSvw71ttcVQ?cluster=devnet
+finalized [create 300s market] slot 528876386
+market  59Equ5ae7x6qngq21CubGBtMx24w7UzTU2wp7VqgV3zh (id 29981051313584)
+link    https://pm-amm-devnet.vercel.app/market/29981051313584
+explorer https://solscan.io/account/59Equ5ae7x6qngq21CubGBtMx24w7UzTU2wp7VqgV3zh?cluster=devnet
+create tx 4z7d8aBn32cpFVvfQvmG1LAnnKBDetk2TR4PZtfcP8Cb76y21AUHNxjmUxxB2MjwaPVKZX65YrLc6vSvw71ttcVQ https://solscan.io/tx/4z7d8aBn32cpFVvfQvmG1LAnnKBDetk2TR4PZtfcP8Cb76y21AUHNxjmUxxB2MjwaPVKZX65YrLc6vSvw71ttcVQ?cluster=devnet
+sent [buy YES 2 mUSDC (cycle market)] 2PoCc5YkB8FNDUKJiEc8CBPgknqGrX9yaowWXsYpCSUybZpQooiGkkQCUg6FnTxsN2WDXoDTfXXGfaQRELPo2n43 https://solscan.io/tx/2PoCc5YkB8FNDUKJiEc8CBPgknqGrX9yaowWXsYpCSUybZpQooiGkkQCUg6FnTxsN2WDXoDTfXXGfaQRELPo2n43?cluster=devnet
+finalized [buy YES 2 mUSDC (cycle market)] slot 528876412
+buy YES tx 2PoCc5YkB8FNDUKJiEc8CBPgknqGrX9yaowWXsYpCSUybZpQooiGkkQCUg6FnTxsN2WDXoDTfXXGfaQRELPo2n43 https://solscan.io/tx/2PoCc5YkB8FNDUKJiEc8CBPgknqGrX9yaowWXsYpCSUybZpQooiGkkQCUg6FnTxsN2WDXoDTfXXGfaQRELPo2n43?cluster=devnet
+bought  3.700606 YES; YES now 55.92%
+waiting for endTs... 355s left
+waiting for endTs... 340s left
+waiting for endTs... 325s left
+waiting for endTs... 310s left
+waiting for endTs... 295s left
+waiting for endTs... 280s left
+waiting for endTs... 265s left
+waiting for endTs... 250s left
+waiting for endTs... 235s left
+waiting for endTs... 220s left
+waiting for endTs... 205s left
+waiting for endTs... 190s left
+waiting for endTs... 175s left
+waiting for endTs... 160s left
+waiting for endTs... 145s left
+waiting for endTs... 130s left
+waiting for endTs... 115s left
+waiting for endTs... 100s left
+waiting for endTs... 85s left
+waiting for endTs... 70s left
+waiting for endTs... 55s left
+waiting for endTs... 40s left
+waiting for endTs... 25s left
+waiting for endTs... 10s left
+sent [resolve YES] 26Fu2mys5yLd3TPTBov32kL59J5UpFwTkF2jRrip3jsXTKY7vuwfpy9aTLHWaYeNaQYH8mpVFWV8Psy77Wjqnn1e https://solscan.io/tx/26Fu2mys5yLd3TPTBov32kL59J5UpFwTkF2jRrip3jsXTKY7vuwfpy9aTLHWaYeNaQYH8mpVFWV8Psy77Wjqnn1e?cluster=devnet
+finalized [resolve YES] slot 528877945
+resolve YES tx 26Fu2mys5yLd3TPTBov32kL59J5UpFwTkF2jRrip3jsXTKY7vuwfpy9aTLHWaYeNaQYH8mpVFWV8Psy77Wjqnn1e https://solscan.io/tx/26Fu2mys5yLd3TPTBov32kL59J5UpFwTkF2jRrip3jsXTKY7vuwfpy9aTLHWaYeNaQYH8mpVFWV8Psy77Wjqnn1e?cluster=devnet
+sent [claim winnings] 4NrhXDzUPqbgUEc3ey69MPdaMvBH9iUkFyxpoKJGNETfE8FhWWa5B7WCxeNar1pSYDABXgziQATrY4CLF3WWcuDM https://solscan.io/tx/4NrhXDzUPqbgUEc3ey69MPdaMvBH9iUkFyxpoKJGNETfE8FhWWa5B7WCxeNar1pSYDABXgziQATrY4CLF3WWcuDM?cluster=devnet
+finalized [claim winnings] slot 528877970
+claim tx 4NrhXDzUPqbgUEc3ey69MPdaMvBH9iUkFyxpoKJGNETfE8FhWWa5B7WCxeNar1pSYDABXgziQATrY4CLF3WWcuDM https://solscan.io/tx/4NrhXDzUPqbgUEc3ey69MPdaMvBH9iUkFyxpoKJGNETfE8FhWWa5B7WCxeNar1pSYDABXgziQATrY4CLF3WWcuDM?cluster=devnet
+final: resolved side=1 (0=unresolved, 1=YES, 2=NO) | YES balance=0 (no ATA / closed) | mUSDC balance=936.770606 | SOL=0.942872
+CYCLE COMPLETE

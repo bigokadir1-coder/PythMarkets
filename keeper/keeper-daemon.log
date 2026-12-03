@@ -1,0 +1,7 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+[2026-12-03T03:49:09.904Z] keeper started | wallet 6AJ3t2JueQG23LWSUnFKSBFaXkD39kahm4YCJUSaqxhh | SOL 0.8887569 | registry /home/hatch/workspace/goals/solana-perps-prediction-markets-hackathon/keeper/markets.json | poll 15s | mode daemon | DEVNET ONLY
+[2026-12-03T03:51:40.016Z] due: SOL/USD above $71 (6m) | market CNE3boxu6Bo3moBDhnBxiyysLsnjGfGdAz5oU1cyvCs2 (id 44039100724933) | feed SOL/USD strike $71 above
+[2026-12-03T03:51:41.430Z]   Pyth SOL/USD $71.23313369 (publish_time 1796269892, age 9s, conf $0.018864950000000002, verif 1) | strike $71 above -> resolve YES
+sent [keeper resolve YES 44039100724933] 59fx1EGUZcYZETCm2SwpHCjHPy4hkpMdAmKgMrWKcQotsDG1kLwi78rNSJWj21FU7mhxi8mWav9yMcZTcEbvhjev https://solscan.io/tx/59fx1EGUZcYZETCm2SwpHCjHPy4hkpMdAmKgMrWKcQotsDG1kLwi78rNSJWj21FU7mhxi8mWav9yMcZTcEbvhjev?cluster=devnet
+finalized [keeper resolve YES 44039100724933] slot 528895007
+[2026-12-03T03:51:47.856Z]   RESOLVED YES tx 59fx1EGUZcYZETCm2SwpHCjHPy4hkpMdAmKgMrWKcQotsDG1kLwi78rNSJWj21FU7mhxi8mWav9yMcZTcEbvhjev https://solscan.io/tx/59fx1EGUZcYZETCm2SwpHCjHPy4hkpMdAmKgMrWKcQotsDG1kLwi78rNSJWj21FU7mhxi8mWav9yMcZTcEbvhjev?cluster=devnet

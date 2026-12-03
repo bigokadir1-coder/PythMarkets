@@ -1,0 +1,14 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+wallet  6AJ3t2JueQG23LWSUnFKSBFaXkD39kahm4YCJUSaqxhh
+SOL 0.972200475
+market  FgBa2cyVtaXL9uPUXy2Y3vGk1RWFgZNC86R6hvkugTxv | authority 6AJ3t2JueQG23LWSUnFKSBFaXkD39kahm4YCJUSaqxhh | endTs 1796268793 (in 3456s) | resolved=0
+YES before 50.00%
+quote: in 5 mUSDC -> out ~9.5066 YES, minOut 9411553
+ATA to create: EWLkMphD owner 6AJ3t2Ju
+ATA to create: 7yzu1mmh owner 6AJ3t2Ju
+sent [buy YES 5 mUSDC (quickstart market)] tLyg6uiQxvV29GtnNRGV94sM79xxpxJ9D3wd77hSaLX69tsQwy4uo2Hr28kTa1Arq6QqjJ4f7M2Eu7hrXEEQTHw https://solscan.io/tx/tLyg6uiQxvV29GtnNRGV94sM79xxpxJ9D3wd77hSaLX69tsQwy4uo2Hr28kTa1Arq6QqjJ4f7M2Eu7hrXEEQTHw?cluster=devnet
+finalized [buy YES 5 mUSDC (quickstart market)] slot 528876016
+bought  9.50654 YES for 5 mUSDC -> YES now 53.09%
+market link https://pm-amm-devnet.vercel.app/market/74121482975792
+explorer https://solscan.io/account/FgBa2cyVtaXL9uPUXy2Y3vGk1RWFgZNC86R6hvkugTxv?cluster=devnet
+BUY DONE

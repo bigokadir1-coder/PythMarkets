@@ -1,0 +1,9 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+market AemVvpcsNzA3zsW6y66ytDnrj319sVVghs59K7i3SqG6 | resolved side=1 (0=unresolved, 1=YES, 2=NO)
+before claim: YES 3.700606 | NO 0 | mUSDC 924.297146
+sent [claim winnings] 3MbbjtTuNo94eMHauAZTax9SECccCdAhH1umNdSq797SxRaDUWLYWRipZNr46jFdZpV34v9KgsUPBYiqxW1C8XwE https://solscan.io/tx/3MbbjtTuNo94eMHauAZTax9SECccCdAhH1umNdSq797SxRaDUWLYWRipZNr46jFdZpV34v9KgsUPBYiqxW1C8XwE?cluster=devnet
+finalized [claim winnings] slot 528894209
+claim tx 3MbbjtTuNo94eMHauAZTax9SECccCdAhH1umNdSq797SxRaDUWLYWRipZNr46jFdZpV34v9KgsUPBYiqxW1C8XwE https://solscan.io/tx/3MbbjtTuNo94eMHauAZTax9SECccCdAhH1umNdSq797SxRaDUWLYWRipZNr46jFdZpV34v9KgsUPBYiqxW1C8XwE?cluster=devnet
+after claim: mUSDC 927.997752 | recovered 3.700606 mUSDC | SOL 0.8887569
+registry updated: status claimed, recovered 3.700606 mUSDC
+{"market":"AemVvpcsNzA3zsW6y66ytDnrj319sVVghs59K7i3SqG6","winningSide":1,"claimTx":"3MbbjtTuNo94eMHauAZTax9SECccCdAhH1umNdSq797SxRaDUWLYWRipZNr46jFdZpV34v9KgsUPBYiqxW1C8XwE","mUsdcRecovered":"3.700606"}

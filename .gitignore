@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.*.example
+**/devnet-wallet.json
+**/*.pem
+**/*.key
+*.keystore
+
+# Logs & local state
+*.log
+.DS_Store

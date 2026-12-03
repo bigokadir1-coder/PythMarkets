@@ -1,0 +1,38 @@
+{
+  "marketPda": "CNE3boxu6Bo3moBDhnBxiyysLsnjGfGdAz5oU1cyvCs2",
+  "marketId": 44039100724933,
+  "phases": {
+    "faucet": {
+      "amount": 1000,
+      "sol": 0,
+      "signature": "5v66JQ5zB1MUj3EPuVc6zg3WDnkq93XCHsTeCxqMnHVocLBjounZW9uok5z6uxjdQhzM2zGfHc2wZGZPbxxZ5aCg"
+    },
+    "solTopUp": {
+      "signature": "2iust685g6ND8JNLw8KwZPqkDuqYbDUiY1hTwbK5fosyT71nT5nF4hhLURvBqcsDGvoTnTt5ADWqrzkGJbF9kny8",
+      "amountSol": 0.03
+    },
+    "balancesAfterFund": {
+      "sol": 0.03,
+      "usdc": "1000"
+    },
+    "buy": {
+      "signature": "5EKTGEJU4yp8c6LjXxxvokj2oPnhVLtnFrjumWAPdu78R3LMcG9ARJ3LKZDGFpuc2Gi9ZoXjwVQxyGAPGW9bFQtv",
+      "amountUsdc": 1,
+      "side": "yes",
+      "quotedOutRaw": 1858072,
+      "minOut": 1839491,
+      "yesBalance": "1.857629"
+    },
+    "resolve": {
+      "skipped": "already resolved by keeper",
+      "winningSide": 1
+    },
+    "claim": {
+      "signature": "2GFtXwSXsQu7cykwqkHVcC3c38CjtAPGqzhrbEySckBPvDRM6snnzGH2NdDxFz8tepnvBtPRCTQPdgeu5piB8hL6",
+      "usdcAfter": "1000.857629",
+      "yesAfter": "0 (no ATA / closed)",
+      "winningSide": 1
+    }
+  },
+  "burner": "6tv2n3ky8dDEG1CjTPikxh8jn4L5VWqv38if6qRn9Dje"
+}

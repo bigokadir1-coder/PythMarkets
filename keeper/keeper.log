@@ -1,0 +1,8 @@
+[2026-12-03T03:40:41.857Z] keeper started | wallet 6AJ3t2JueQG23LWSUnFKSBFaXkD39kahm4YCJUSaqxhh | SOL 0.94437095 | registry /home/hatch/workspace/goals/solana-perps-prediction-markets-hackathon/keeper/markets.json | poll 15s | mode daemon | DEVNET ONLY
+[2026-12-03T03:46:57.111Z] due: SOL above $71 in 6 min? | market AemVvpcsNzA3zsW6y66ytDnrj319sVVghs59K7i3SqG6 (id 139139785637614) | feed SOL/USD strike $71 above
+[2026-12-03T03:46:57.989Z]   Pyth SOL/USD $71.10815894 (publish_time 1796269600, age 17s, conf $0.02462128, verif 1) | strike $71 above -> resolve YES
+[2026-12-03T03:47:04.023Z]   RESOLVED YES tx gThBB34UuPYQaHCDFaVqimjj2xi2tyx3qdQNrtfApgqBbDYbBJY8TWj2syQeZU3o3FgvPx3ESCoghnF6zYyM12H https://solscan.io/tx/gThBB34UuPYQaHCDFaVqimjj2xi2tyx3qdQNrtfApgqBbDYbBJY8TWj2syQeZU3o3FgvPx3ESCoghnF6zYyM12H?cluster=devnet
+[2026-12-03T03:49:09.904Z] keeper started | wallet 6AJ3t2JueQG23LWSUnFKSBFaXkD39kahm4YCJUSaqxhh | SOL 0.8887569 | registry /home/hatch/workspace/goals/solana-perps-prediction-markets-hackathon/keeper/markets.json | poll 15s | mode daemon | DEVNET ONLY
+[2026-12-03T03:51:40.016Z] due: SOL/USD above $71 (6m) | market CNE3boxu6Bo3moBDhnBxiyysLsnjGfGdAz5oU1cyvCs2 (id 44039100724933) | feed SOL/USD strike $71 above
+[2026-12-03T03:51:41.430Z]   Pyth SOL/USD $71.23313369 (publish_time 1796269892, age 9s, conf $0.018864950000000002, verif 1) | strike $71 above -> resolve YES
+[2026-12-03T03:51:47.856Z]   RESOLVED YES tx 59fx1EGUZcYZETCm2SwpHCjHPy4hkpMdAmKgMrWKcQotsDG1kLwi78rNSJWj21FU7mhxi8mWav9yMcZTcEbvhjev https://solscan.io/tx/59fx1EGUZcYZETCm2SwpHCjHPy4hkpMdAmKgMrWKcQotsDG1kLwi78rNSJWj21FU7mhxi8mWav9yMcZTcEbvhjev?cluster=devnet

@@ -1,0 +1,87 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+wallet  6AJ3t2JueQG23LWSUnFKSBFaXkD39kahm4YCJUSaqxhh
+market  FgBa2cyVtaXL9uPUXy2Y3vGk1RWFgZNC86R6hvkugTxv | endTs 1796268793 | resolved side=0 (0=unresolved, 1=YES, 2=NO)
+YES held before: 9.50654
+waiting for endTs... 1117s left
+waiting for endTs... 1102s left
+waiting for endTs... 1087s left
+waiting for endTs... 1072s left
+waiting for endTs... 1057s left
+waiting for endTs... 1042s left
+waiting for endTs... 1027s left
+waiting for endTs... 1012s left
+waiting for endTs... 997s left
+waiting for endTs... 982s left
+waiting for endTs... 967s left
+waiting for endTs... 952s left
+waiting for endTs... 937s left
+waiting for endTs... 922s left
+waiting for endTs... 907s left
+waiting for endTs... 892s left
+waiting for endTs... 877s left
+waiting for endTs... 862s left
+waiting for endTs... 847s left
+waiting for endTs... 832s left
+waiting for endTs... 817s left
+waiting for endTs... 802s left
+waiting for endTs... 787s left
+waiting for endTs... 772s left
+waiting for endTs... 757s left
+waiting for endTs... 742s left
+waiting for endTs... 727s left
+waiting for endTs... 712s left
+waiting for endTs... 697s left
+waiting for endTs... 682s left
+waiting for endTs... 667s left
+waiting for endTs... 652s left
+waiting for endTs... 637s left
+waiting for endTs... 622s left
+waiting for endTs... 607s left
+waiting for endTs... 592s left
+waiting for endTs... 577s left
+waiting for endTs... 562s left
+waiting for endTs... 547s left
+waiting for endTs... 532s left
+waiting for endTs... 517s left
+waiting for endTs... 502s left
+waiting for endTs... 487s left
+waiting for endTs... 472s left
+waiting for endTs... 456s left
+waiting for endTs... 441s left
+waiting for endTs... 426s left
+waiting for endTs... 411s left
+waiting for endTs... 396s left
+waiting for endTs... 381s left
+waiting for endTs... 366s left
+waiting for endTs... 351s left
+waiting for endTs... 336s left
+waiting for endTs... 321s left
+waiting for endTs... 306s left
+waiting for endTs... 291s left
+waiting for endTs... 276s left
+waiting for endTs... 261s left
+waiting for endTs... 246s left
+waiting for endTs... 231s left
+waiting for endTs... 216s left
+waiting for endTs... 201s left
+waiting for endTs... 186s left
+waiting for endTs... 171s left
+waiting for endTs... 156s left
+waiting for endTs... 141s left
+waiting for endTs... 126s left
+waiting for endTs... 111s left
+waiting for endTs... 96s left
+waiting for endTs... 81s left
+waiting for endTs... 66s left
+waiting for endTs... 51s left
+waiting for endTs... 36s left
+waiting for endTs... 21s left
+waiting for endTs... 6s left
+sent [resolve quickstart YES] oYYUFESNHtk1JWB517mYVepmDrCf6ABPEuNFyiskK9DbgbVD4CvUYRspqWNnp2sqSSxtzacmdBYUdiV9pQcyJMA https://solscan.io/tx/oYYUFESNHtk1JWB517mYVepmDrCf6ABPEuNFyiskK9DbgbVD4CvUYRspqWNnp2sqSSxtzacmdBYUdiV9pQcyJMA?cluster=devnet
+finalized [resolve quickstart YES] slot 528890480
+resolve YES tx oYYUFESNHtk1JWB517mYVepmDrCf6ABPEuNFyiskK9DbgbVD4CvUYRspqWNnp2sqSSxtzacmdBYUdiV9pQcyJMA https://solscan.io/tx/oYYUFESNHtk1JWB517mYVepmDrCf6ABPEuNFyiskK9DbgbVD4CvUYRspqWNnp2sqSSxtzacmdBYUdiV9pQcyJMA?cluster=devnet
+sent [claim quickstart winnings] 4kbaA7cjVE3j868vqMyaBbTBDPcNesyRi8cY1csRrbAXhBbJSwQPQzqyfi51xCAmQ8uUTroVwWUkuprCMx36K1XT https://solscan.io/tx/4kbaA7cjVE3j868vqMyaBbTBDPcNesyRi8cY1csRrbAXhBbJSwQPQzqyfi51xCAmQ8uUTroVwWUkuprCMx36K1XT?cluster=devnet
+finalized [claim quickstart winnings] slot 528890504
+claim tx 4kbaA7cjVE3j868vqMyaBbTBDPcNesyRi8cY1csRrbAXhBbJSwQPQzqyfi51xCAmQ8uUTroVwWUkuprCMx36K1XT https://solscan.io/tx/4kbaA7cjVE3j868vqMyaBbTBDPcNesyRi8cY1csRrbAXhBbJSwQPQzqyfi51xCAmQ8uUTroVwWUkuprCMx36K1XT?cluster=devnet
+final: resolved side=1 | YES balance=0 (no ATA / closed) | mUSDC balance=946.277146 | SOL=0.94437095
+QUICKSTART RESOLVE+CLAIM COMPLETE
