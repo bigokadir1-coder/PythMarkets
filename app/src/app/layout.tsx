@@ -15,6 +15,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <a href="/" style={{ color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 20 }}>
             Pyth Auto Predict
           </a>
+          <a href="/long-tail" style={{ color: "#93c5fd", textDecoration: "none", fontSize: 14 }}>
+            Long Tail Screener
+          </a>
           <span style={{ color: "#888", fontSize: 13 }}>
             pm-AMM · Solana devnet · auto-resolved by Pyth
           </span>

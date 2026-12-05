@@ -21,6 +21,23 @@ The gap it fills: on pm-AMM today, markets are created and resolved manually by 
 
 Only markets the keeper created can be auto-resolved (pm-AMM gives `resolveMarket` authority to the creator key) — the UI labels every market *auto-resolve by keeper* or *manual-resolve* so this is transparent.
 
+## Long Tail — CoinGecko hackathon track (built Dec 2026, NEW)
+
+**New feature, built from 1 Dec 2026 for the CoinGecko Long Tail hackathon (Superteam Earn, track: Trading & Financial Markets; submissions close 15 Dec 2026 23:59 UTC).** It is a clearly separate feature on top of the original PythMarkets app: a CoinGecko-powered screener for Solana's long tail, with a one-click bridge into the prediction markets above.
+
+- **Screener (`/long-tail`, `src/app/long-tail/page.tsx`)**: Solana-ecosystem tokens from CoinGecko — long tail (market cap $100K–$100M, stablecoins excluded), trending, top gainers/losers 24h, and trending on-chain pools (liquidity, FDV, 24h volume). Data refreshes every 60 s.
+- **Risk panel (`src/components/TokenRiskPanel.tsx`)**: per-token risks — thin on-chain liquidity (best GeckoTerminal pool reserve), FDV/market-cap dilution, 7-day volatility, 24h range — plus a CoinGecko-vs-Pyth price cross-check (in bps) for tokens with a Pyth feed.
+- **Screener → Predict bridge**: tokens with a Pyth feed (SOL/BTC/ETH) prefill a *price market* (auto-resolved by the keeper from Pyth); every other token prefills a *binary market* (manual-resolve — labelled as such, since no oracle can settle it automatically). The home-page creation form picks up the prefill via sessionStorage (`src/lib/prefill.ts`).
+- **Tokenized assets (`src/components/TokenizedAssets.tsx`)**: real-world assets as tokens (CoinGecko `tokenized-products` category) — the other end of the long tail.
+
+### How CoinGecko API is used
+
+All market data on `/long-tail` comes from the CoinGecko API — it is core to the feature, not decoration: `/coins/markets` (Solana ecosystem + tokenized-products), `/search/trending`, `/onchain/networks/solana/trending_pools`, `/coins/{id}`, and GeckoTerminal `/networks/solana/tokens/{mint}/pools` for per-token liquidity. Served through a server-side proxy (`src/app/api/coingecko/route.ts`, client in `src/lib/coingecko.ts`) with a 60 s in-memory + CDN cache, because the public API rate-limits aggressively. The public API needs no key; an optional free Analyst key (`COINGECKO_API_KEY` in `.env.local`, never committed) raises the limit. CoinGecko attribution is shown wherever its data appears.
+
+### How Solana is used
+
+Solana is the settlement layer: the bridge creates a real market on the PREDICT pm-AMM program (devnet), tradeable with the burner wallet and resolved by the Pyth oracle (price markets) or manually (binary markets). Everything stays on devnet — paper trading only, no real funds.
+
 ## Architecture
 
 ```
@@ -125,7 +142,9 @@ No other team's hackathon code is used. Devnet test assets only; nothing in this
 - [x] Phase 1 — research: Pyth devnet verified, pm-AMM verified, resolution authority mapped
 - [x] Phase 2 — first live market + full 360 s cycle + keeper auto-resolution, all verified on-chain
 - [x] App: market list, creation form, market page, transparency panel, burner wallet
+- [x] Long Tail feature (`/long-tail`): CoinGecko screener + risk panel + Screener → Predict bridge + tokenized assets (Dec 2026)
 - [ ] Demo video + hackathon submission (before 9 Dec 2026, 04:00 WIB)
+- [ ] Long Tail submission (Superteam Earn, before 15 Dec 2026 23:59 UTC) + demo video ≤ 3 min
 
 ## License
 

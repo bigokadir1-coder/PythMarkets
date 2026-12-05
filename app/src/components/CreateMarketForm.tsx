@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { PmAmmClient } from "@pm-amm/sdk";
 import { solscanAccountUrl, solscanTxUrl } from "@/lib/constants";
+import type { MarketPrefill } from "@/lib/prefill";
 
 /**
  * Market creation form (home page).
@@ -33,17 +34,24 @@ export function CreateMarketForm({
   burnerClient,
   burnerReady,
   burnerPubkey,
+  initial,
 }: {
   burnerClient: PmAmmClient | null;
   burnerReady: boolean;
   burnerPubkey: string | null;
+  /**
+   * Prefill from /long-tail ("Long Tail Screener → Predict"). The home page
+   * remounts this form (via `key`) when a prefill arrives, so these initial
+   * values are applied. Strike comes from the live CoinGecko price.
+   */
+  initial?: MarketPrefill;
 }) {
-  const [type, setType] = useState<"price" | "binary">("price");
-  const [feed, setFeed] = useState("SOL/USD");
-  const [strike, setStrike] = useState("75");
-  const [direction, setDirection] = useState<"above" | "below">("above");
-  const [name, setName] = useState("");
-  const [yesPct, setYesPct] = useState("50");
+  const [type, setType] = useState<"price" | "binary">(initial?.type ?? "price");
+  const [feed, setFeed] = useState(initial?.feed ?? "SOL/USD");
+  const [strike, setStrike] = useState(initial?.strike ?? "75");
+  const [direction, setDirection] = useState<"above" | "below">(initial?.direction ?? "above");
+  const [name, setName] = useState(initial?.name ?? "");
+  const [yesPct, setYesPct] = useState(initial?.yesPct ?? "50");
   const [duration, setDuration] = useState("360");
   const [deposit, setDeposit] = useState("10");
   const [creator, setCreator] = useState<Creator>("keeper");
@@ -139,6 +147,11 @@ export function CreateMarketForm({
       style={{ border: "1px solid #2a2f3a", borderRadius: 8, padding: 16, marginBottom: 20 }}
     >
       <h2 style={{ fontSize: 17, margin: "0 0 4px" }}>Create a market</h2>
+      {initial?.label && (
+        <p style={{ color: "#93c5fd", fontSize: 13, margin: "0 0 8px" }}>
+          Prefilled from the Long Tail screener: {initial.label} — check the strike, then create.
+        </p>
+      )}
       <p style={{ color: "#999", fontSize: 13, margin: "0 0 14px" }}>
         Price markets are created by the keeper and <strong>auto-resolve from Pyth</strong> at
         expiry. Markets created by your burner wallet are{" "}

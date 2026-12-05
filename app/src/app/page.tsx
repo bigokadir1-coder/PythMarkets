@@ -8,6 +8,7 @@ import { marketState } from "@/lib/pm-amm-helpers";
 import { useBurnerWallet } from "@/hooks/useBurnerWallet";
 import { BurnerBar } from "@/components/BurnerBar";
 import { CreateMarketForm } from "@/components/CreateMarketForm";
+import { loadPrefill, type MarketPrefill } from "@/lib/prefill";
 
 function decodeName(name: number[]): string {
   return String.fromCharCode(...name).replace(/\0/g, "").trim();
@@ -31,6 +32,14 @@ export default function Home() {
   const burner = useBurnerWallet();
   const [rows, setRows] = useState<Row[] | null>(null);
   const [error, setError] = useState<string | null>(null);
+  // Prefill from /long-tail ("Long Tail Screener → Predict"): the screener
+  // saves a MarketPrefill in sessionStorage and navigates here; it is read
+  // once, then the form remounts with those initial values.
+  const [prefill, setPrefill] = useState<MarketPrefill | null>(null);
+
+  useEffect(() => {
+    setPrefill(loadPrefill());
+  }, []);
 
   const readOnly = useMemo(
     () => PmAmmClient.readOnly(new Connection(RPC_URL, "confirmed"), PROGRAM_ID, USDC_MINT),
@@ -91,9 +100,11 @@ export default function Home() {
         in the loop. Trade with your burner wallet (1,000 mUSDC, free on devnet).
       </p>
       <CreateMarketForm
+        key={prefill ? `prefill-${prefill.label ?? prefill.type}` : "default"}
         burnerClient={burner.client}
         burnerReady={burner.status === "ready"}
         burnerPubkey={burner.publicKey?.toBase58() ?? null}
+        initial={prefill ?? undefined}
       />
       {error && <p style={{ color: "#f87171" }}>Failed to list markets: {error}</p>}
       {rows === null && !error && <p>Loading markets…</p>}
