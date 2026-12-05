@@ -27,6 +27,15 @@ Prediction Markets", submit before 9 Dec 2026 04:00 WIB.
   a tie resolves NO), never on a stale price. Shared state lives in
   `../keeper/markets.json` — the app appends to it on creation, the keeper
   updates it on resolution.
+- **Long Tail** (`/long-tail`, new Dec 2026 for the CoinGecko hackathon):
+  CoinGecko-powered screener for Solana's long tail (mcap $100K–$100M,
+  trending, gainers/losers, trending pools) + per-token risk panel
+  (liquidity, FDV/mcap, 7d volatility, CoinGecko-vs-Pyth cross-check) +
+  one-click bridge into the creation form (price market for Pyth-feed
+  tokens, binary market otherwise) + tokenized-assets section. See
+  `src/lib/coingecko.ts`, `src/app/api/coingecko/route.ts`,
+  `src/components/LongTailScreener.tsx`, `TokenRiskPanel.tsx`,
+  `TokenizedAssets.tsx`, `src/lib/prefill.ts`.
 
 ## Status (3 Dec 2026, ~10:45 WIB)
 
@@ -57,6 +66,8 @@ npm run build                        # production build check
 | `NEXT_PUBLIC_USDC_MINT` | Devnet mock USDC `3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ` |
 | `KEEPER_KEYPAIR_PATH` | **Server-only.** Path to the keeper keypair file (default `../quickstart/devnet-wallet.json`, the builder wallet). Alternative: `KEEPER_SECRET_KEY` (base58). Never `NEXT_PUBLIC_`, never commit the key file. |
 | `KEEPER_REGISTRY_PATH` | Optional override for the market registry (default `../keeper/markets.json`). |
+| `COINGECKO_API_KEY` | Optional. Free CoinGecko Analyst key for the Long Tail feature (higher rate limits). Public API works without it. Never commit a key. |
+| `COINGECKO_API_BASE_URL` | Optional override (default `https://api.coingecko.com/api/v3`). |
 
 ## API routes (server-side only)
 
@@ -66,6 +77,7 @@ npm run build                        # production build check
 | `GET /api/registry[?marketId=…]` | Registry entries merged with live on-chain state (one batched RPC read). Derives `creator` (= on-chain authority) and `autoResolve` when the entry doesn't record them. |
 | `POST /api/registry` | Records a market created outside this API route (e.g. by a burner wallet). Verified on-chain first (market exists, authority == claimed creator). Always `autoResolve: false`. |
 | `GET /api/pyth?feed=SOL/USD` | Live Pyth push-feed price from the fixed sponsored account, with age/confidence and a `fresh` flag (age ≤ 120 s, verification 1, conf ≤ 50 bps). |
+| `GET /api/coingecko?action=markets\|trending\|pools\|tokenized\|coin&id=…\|token-pools&mint=…` | CoinGecko data for the Long Tail feature (server-side proxy + 60 s cache; public API, no key required). `markets` = Solana ecosystem, `pools` = trending Solana on-chain pools, `tokenized` = tokenized-products, `coin` = per-token detail, `token-pools` = GeckoTerminal pools for one Solana mint. |
 
 ## Design notes
 
