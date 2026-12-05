@@ -1,9 +1,10 @@
 /**
  * Server-side CoinGecko client for the Long Tail feature.
  *
- * Uses the PUBLIC CoinGecko API — no key required. If a (free) Analyst API
- * key is claimed later, set COINGECKO_API_KEY in .env.local and it is sent
- * as `x-cg-api-key` (higher rate limits). NEVER commit a key.
+ * Uses the PUBLIC CoinGecko API — no key required. If the free Analyst API
+ * key (Pro tier) is set as COINGECKO_API_KEY, requests go to the Pro host
+ * (https://pro-api.coingecko.com/api/v3) with header `x-cg-pro-api-key`
+ * (higher rate limits). NEVER commit a key.
  *
  * Rate-limit hygiene: the public API allows only a handful of calls per
  * minute from one IP, and Vercel egress IPs are shared — every response is
@@ -19,10 +20,15 @@
  *  - GeckoTerminal /networks/solana/tokens/{mint}/pools — pools for one mint
  */
 
-const BASE =
-  process.env.COINGECKO_API_BASE_URL ?? "https://api.coingecko.com/api/v3";
+const PUBLIC_BASE = "https://api.coingecko.com/api/v3";
+const PRO_BASE = "https://pro-api.coingecko.com/api/v3";
 const GECKO_TERMINAL_BASE = "https://api.geckoterminal.com/api/v2";
 const API_KEY = process.env.COINGECKO_API_KEY; // optional, never committed
+// Analyst keys are Pro-tier: they authenticate against the Pro host with
+// `x-cg-pro-api-key`. Without a key the public API is used (no header).
+// COINGECKO_API_BASE_URL overrides the host (must match the key type).
+const BASE =
+  process.env.COINGECKO_API_BASE_URL ?? (API_KEY ? PRO_BASE : PUBLIC_BASE);
 
 const TTL_MS = 60_000;
 const cache = new Map<string, { at: number; data: unknown }>();
@@ -33,7 +39,7 @@ async function cgFetch<T>(path: string, base: string = BASE): Promise<T> {
   const hit = cache.get(key);
   if (hit && now - hit.at < TTL_MS) return hit.data as T;
   const headers: Record<string, string> = {};
-  if (base === BASE && API_KEY) headers["x-cg-api-key"] = API_KEY;
+  if (base === BASE && API_KEY) headers["x-cg-pro-api-key"] = API_KEY;
   const res = await fetch(`${base}${path}`, { headers });
   if (!res.ok) {
     const text = await res.text().catch(() => "");
