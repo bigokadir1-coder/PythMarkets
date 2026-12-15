@@ -38,6 +38,12 @@ All market data on `/long-tail` comes from the CoinGecko API — it is core to t
 
 Solana is the settlement layer: the bridge creates a real market on the PREDICT pm-AMM program (devnet), tradeable with the burner wallet and resolved by the Pyth oracle (price markets) or manually (binary markets). Everything stays on devnet — paper trading only, no real funds.
 
+Live app: https://pyth-markets.vercel.app/long-tail
+Demo video (1:50): https://youtu.be/Ic73kCF0Zt8
+![Long Tail screener](docs/long-tail-screener.png)
+![Token risk panel](docs/long-tail-risk.png)
+![Screener to Predict home](docs/long-tail-home.png)
+
 ## Architecture
 
 ```
